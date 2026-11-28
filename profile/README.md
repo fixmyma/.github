@@ -1,15 +1,11 @@
-![FixMyMA – Mannheim · Open Source](https://raw.githubusercontent.com/fixmyma/.github/main/fixmyma-org-banner.webp)
+![FixMyMA — Mannheim · Open Source](https://raw.githubusercontent.com/fixmyma/.github/main/fixmyma-org-banner.webp)
 
 # FixMyMA
 
-**Wo melde ich einen Schaden in Mannheim?**
+**Where can I report damage in Mannheim?**
 
-FixMyMA ist ein unabhängiges Open-Source-Projekt. In der Web-App kannst du einen Schaden beschreiben, verfügbare offizielle Meldewege prüfen und den Meldetext zum Weitergeben vorbereiten.
+FixMyMA is an independent open-source project. Describe damage, check available official reporting routes, and prepare a message to forward yourself. The app does not send reports automatically.
 
-## So hat es angefangen
+A broken glass pane at the Waldhof Nord stop inspired the first reporting flow.
 
-Eine kaputte Glasscheibe am Wartehäuschen „Waldhof Nord“ wirft eine einfache Frage auf: An wen melde ich das? An diesem Beispiel entwickeln wir den ersten Ablauf.
-
-## Mitmachen
-
-Im [Web-Repository](https://github.com/fixmyma/web) findest du den Quellcode und die Anleitung zum lokalen Start. Einen Fehler, einen fehlenden Meldeweg oder eine Idee kannst du über die [Issues](https://github.com/fixmyma/web/issues) einbringen.
+Explore the code and setup instructions in [web](https://github.com/fixmyma/web), or suggest a fix, a missing reporting route, or an idea through [issues](https://github.com/fixmyma/web/issues).
